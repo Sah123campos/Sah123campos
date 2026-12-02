@@ -375,7 +375,7 @@ Todos rodam no navegador, no computador e no celular, sem instalar nada. Arte de
 - [x] **API REST** com Spring Boot, Spring Security e JWT · [FeedEduc](https://github.com/Sah123campos/concerto-feededuc)
 - [x] RPGs completos no navegador, com multiplayer e PWA offline
 - [x] Dashboards com React, TypeScript e testes automatizados · [Painel Finanças](https://github.com/Sah123campos/Financas)
-- [ ] **Gerenciador de Tarefas** com Spring Boot e Thymeleaf · *em desenvolvimento*
+- [x] **Gerenciador de Tarefas** com Spring Boot, Thymeleaf, Spring Data JPA e H2 · [Código](https://github.com/Sah123campos/gerenciador_de_tarefas) · [Demo estática](https://sah123campos.github.io/gerenciador_de_tarefas/)
 - [ ] **Microsserviços** com Spring Cloud · *estudando*
 - [ ] **Containers em produção** com Docker, Kubernetes e AWS · *estudando*
 
