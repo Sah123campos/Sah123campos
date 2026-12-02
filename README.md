@@ -12,8 +12,6 @@
 <p align="center">
   <a href="https://sah123campos.github.io/Portfolio_do_Samuel/"><img src="https://img.shields.io/badge/Portf%C3%B3lio_3D-8BD45A?style=for-the-badge&logo=threedotjs&logoColor=050a14" alt="Portfólio 3D"/></a>
   <a href="https://www.linkedin.com/in/samuel-santana-7623402b8/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:samuspcampos@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-  <a href="https://wa.me/5519989507788"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 <p align="center">
@@ -25,6 +23,7 @@
 
 <p align="center">
   <a href="#sobre"><b>Sobre</b></a> ·
+  <a href="#projetos-em-destaque"><b>Destaques</b></a> ·
   <a href="#stack"><b>Stack</b></a> ·
   <a href="#backend"><b>Back-end</b></a> ·
   <a href="#3d"><b>3D</b></a> ·
@@ -40,36 +39,18 @@
 <a name="sobre"></a>
 ## 👨‍💻 Sobre mim
 
-Construo sistemas web de ponta a ponta, com foco em **back-end Java e Spring Boot**. Comecei fazendo sites para pequenas empresas, passei pelo 3D no navegador e agora estou descendo a pilha até o back-end. No tempo livre, faço o navegador renderizar planetas, fábricas e carros em 3D, e crio **RPGs em pixel art** com arte desenhada em código e música sintetizada na hora.
+Sou desenvolvedor full-stack na UFSCar (DeOTIC), com foco em **Java, Spring Boot e APIs REST**. Também crio experiências 3D com Three.js e RPGs em pixel art para o navegador.
 
-```java
-@Component
-public class SamuelSantana implements DesenvolvedorFullStack {
+Fiz o curso técnico em Análise e Desenvolvimento de Sistemas no SENAI e curso graduação na mesma área. Atualmente estudo Spring Security, Spring Cloud, AWS, Docker e Kubernetes.
 
-    private final String trabalho = "UFSCar · Secretaria Geral de Informática · DeOTIC";
-    private final String foco     = "Back-end com Java, Spring Boot e JPA";
+## Projetos em destaque
 
-    private final List<String> formacao = List.of(
-        "Técnico em Análise e Desenvolvimento de Sistemas · SENAI",
-        "Graduação em Análise e Desenvolvimento de Sistemas · cursando"
-    );
-
-    private final List<String> jaFiz = List.of(
-        "API REST com Spring Security e JWT", "Sites no ar para clientes",
-        "Experiências 3D com shaders", "RPGs completos no navegador", "PWAs que funcionam offline"
-    );
-
-    private final List<String> estudandoAgora = List.of(
-        "Spring Security avançado", "Microsserviços com Spring Cloud",
-        "AWS", "Docker e Kubernetes"
-    );
-
-    @Override
-    public String lema() {
-        return "Sempre aprendendo, sempre evoluindo.";
-    }
-}
-```
+| Projeto | O que você encontra | Links |
+| --- | --- | --- |
+| **FeedEduc** | API de feedback escolar com autenticação JWT, histórico e respostas. | [Código](https://github.com/Sah123campos/concerto-feededuc) |
+| **Portfólio 3D** | Galeria de projetos em órbita, com navegação por rolagem e um núcleo de partículas. | [Demo](https://sah123campos.github.io/Portfolio_do_Samuel/) · [Código](https://github.com/Sah123campos/Portfolio_do_Samuel) |
+| **O Sistema Solar** | Experiência interativa com planetas renderizados em Three.js e GLSL. | [Demo](https://sah123campos.github.io/sistema-solar/) · [Código](https://github.com/Sah123campos/sistema-solar) |
+| **Painel Finanças** | Dashboard financeiro em React e TypeScript, com testes automatizados. | [Demo](https://sah123campos.github.io/Financas/) · [Código](https://github.com/Sah123campos/Financas) |
 
 <!-- ============================== TRAJETÓRIA ============================== -->
 ## 🧭 Trajetória
@@ -413,13 +394,10 @@ Todos rodam no navegador, no computador e no celular, sem instalar nada. Arte de
 <a name="contato"></a>
 ## 📫 Contato
 
-Tem um projeto, uma vaga ou uma dúvida sobre algum dos meus trabalhos? Respondo por e-mail ou WhatsApp.
+Para conversar sobre projetos ou oportunidades, me encontre no LinkedIn.
 
 <p align="center">
-  <a href="mailto:samuspcampos@gmail.com"><img src="https://img.shields.io/badge/samuspcampos@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-  <a href="https://wa.me/5519989507788"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <a href="https://www.linkedin.com/in/samuel-santana-7623402b8/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/_samusantana_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://sah123campos.github.io/Portfolio_do_Samuel/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0b1628?style=for-the-badge&logo=threedotjs&logoColor=8BD45A" alt="Portfólio"/></a>
 </p>
 
