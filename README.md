@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://sah123campos.github.io/Portfolio_do_Samuel/">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8BD45A&center=true&vCenter=true&width=680&lines=Back-end+com+Java+e+Spring+Boot;Desenvolvedor+na+UFSCar+%E2%80%A2+DeOTIC;Experi%C3%AAncias+3D+com+Three.js+e+WebGL;RPGs+em+pixel+art+feitos+do+zero;Sempre+aprendendo%2C+sempre+evoluindo" alt="Back-end com Java e Spring Boot · Desenvolvedor na UFSCar · Experiências 3D · RPGs em pixel art"/>
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8BD45A&center=true&vCenter=true&width=680&lines=Back-end+com+Java+e+Spring+Boot;Proxmox+e+virtualiza%C3%A7%C3%A3o+%E2%80%A2+UFSCar;Experi%C3%AAncias+3D+com+Three.js+e+WebGL;RPGs+em+pixel+art+feitos+do+zero;Sempre+aprendendo%2C+sempre+evoluindo" alt="Back-end com Java e Spring Boot · Proxmox e virtualização na UFSCar · Experiências 3D · RPGs em pixel art"/>
   </a>
 </p>
 
@@ -39,7 +39,7 @@
 <a name="sobre"></a>
 ## 👨‍💻 Sobre mim
 
-Sou desenvolvedor full-stack na UFSCar (DeOTIC), com foco em **Java, Spring Boot e APIs REST**. Também crio experiências 3D com Three.js e RPGs em pixel art para o navegador.
+Na UFSCar (DeOTIC), atuo com **virtualização de infraestrutura**, com foco em **Proxmox e máquinas virtuais**. Nos meus projetos de desenvolvimento web, trabalho com **Java, Spring Boot e APIs REST**. Também crio experiências 3D com Three.js e RPGs em pixel art para o navegador.
 
 Fiz o curso técnico em Análise e Desenvolvimento de Sistemas no SENAI e curso graduação na mesma área. Atualmente estudo Spring Security, Spring Cloud, AWS, Docker e Kubernetes.
 
@@ -60,7 +60,7 @@ Fiz o curso técnico em Análise e Desenvolvimento de Sistemas no SENAI e curso 
 | 🎓 | **SENAI** | Técnico em Análise e Desenvolvimento de Sistemas: lógica, orientação a objetos, banco de dados e arquitetura de sistemas |
 | **2025** | **Sites para clientes** | Imobiliária, construtora e empresa de engenharia, do layout à publicação |
 | **2026** | **Experiências 3D** | Sistema Solar, Núcleo Meridiano e Aura Motors, com Three.js, shaders e animação guiada pela rolagem |
-| **2026** | **UFSCar · DeOTIC** | Desenvolvedor na Universidade Federal de São Carlos, na Secretaria Geral de Informática, atuando no DeOTIC |
+| **2026** | **UFSCar · DeOTIC** | Atuação com Proxmox e máquinas virtuais na Secretaria Geral de Informática da UFSCar |
 | **2026** | **Jogos web** | RPGs em pixel art com motor próprio, combate por turnos, enigmas, multiplayer e controles para celular |
 | **Agora** | **Graduação + back-end Java** | Cursando Análise e Desenvolvimento de Sistemas e construindo APIs com Spring Boot, Spring Security e JWT |
 
