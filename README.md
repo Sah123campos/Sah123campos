@@ -377,6 +377,7 @@ Todos rodam no navegador, no computador e no celular, sem instalar nada. Arte de
 - [x] Dashboards com React, TypeScript e testes automatizados · [Painel Finanças](https://github.com/Sah123campos/Financas)
 - [x] **Gerenciador de Tarefas** com Spring Boot, Thymeleaf, Spring Data JPA e H2 · [Código](https://github.com/Sah123campos/gerenciador_de_tarefas) · [Demo estática](https://sah123campos.github.io/gerenciador_de_tarefas/)
 - [ ] **Microsserviços** com Spring Cloud · *estudando*
+- [x] **Estudo sobre provedores de nuvem** (AWS, Azure e Google Cloud) · [Projeto](https://github.com/Sah123campos/estudodocker)
 - [ ] **Containers em produção** com Docker, Kubernetes e AWS · *estudando*
 
 <!-- ============================== ATIVIDADE ============================== -->
